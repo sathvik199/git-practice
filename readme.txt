@@ -1,1 +1,1 @@
-Learning git commnds
+Practising GitHub remote operations
