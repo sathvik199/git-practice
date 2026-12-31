@@ -1,2 +1,2 @@
-My first devops Git project
+My app developed by the login team
 learning git for devops engineering
