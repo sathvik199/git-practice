@@ -1,2 +1,2 @@
-My first devops Git project
+My application developed by the dashboard team
 learning git for devops engineering
